@@ -1,0 +1,121 @@
+{
+  "venue": {
+    "id": "venue-bristol-weekend-pour-2026",
+    "name": "Bristol Harbourside Wine Hall",
+    "eventName": "Weekend Pour Festival",
+    "description": "A weekend format tasting event split by style: crisp whites, full-bodied reds, and celebration fizz.",
+    "backgroundImageUrl": "https://images.unsplash.com/photo-1470158499416-75be9aa0c4db?auto=format&fit=crop&w=1600&q=80",
+    "eventDate": "2026-07-11",
+    "eventStartAt": "2026-07-11T14:00:00.000Z",
+    "eventEndAt": "2026-07-11T20:30:00.000Z",
+    "venueWebsiteUrl": "https://www.majestic.co.uk/wine",
+    "eventWebsiteUrl": "https://www.virginwines.co.uk/browse"
+  },
+  "tables": [
+    {
+      "id": "table-bristol-crisp-whites",
+      "name": "Crisp Whites",
+      "description": "Citrus-led whites and lively acidity for warm-weather tasting.",
+      "wines": [
+        {
+          "id": "wine-bristol-brio",
+          "name": "Brio Pinot Grigio 2024",
+          "region": "Italy",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41948101414.webp"
+        },
+        {
+          "id": "wine-bristol-16-pigs",
+          "name": "16 Little Black Pigs Pinot Grigio 2025",
+          "region": "South Eastern Australia",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36657102291.webp"
+        },
+        {
+          "id": "wine-bristol-black-pig-sb",
+          "name": "The Black Pig Sauvignon Blanc 2025",
+          "region": "Australia",
+          "grapeVariety": "Sauvignon Blanc",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36689102291.webp"
+        },
+        {
+          "id": "wine-bristol-senti",
+          "name": "Senti Prosecco Extra Dry NV",
+          "region": "Veneto, Italy",
+          "grapeVariety": "Glera (Prosecco)",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37256102461.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-bristol-bold-reds",
+      "name": "Bold Reds",
+      "description": "Ripe fruit, spice, and oak-forward reds for richer pairings.",
+      "wines": [
+        {
+          "id": "wine-bristol-prize-shiraz",
+          "name": "The Black Pig The Prize Shiraz 2023",
+          "region": "McLaren Vale, Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36779102291.webp"
+        },
+        {
+          "id": "wine-bristol-ripper",
+          "name": "Ripper Shiraz 2025",
+          "region": "Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z40409101414.webp"
+        },
+        {
+          "id": "wine-bristol-depasso",
+          "name": "Depasso Nero d'Avola Leggermente Appassito 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38735101434.webp"
+        },
+        {
+          "id": "wine-bristol-eghemon",
+          "name": "Eghemon Passimiento 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37042101434.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-bristol-signature-picks",
+      "name": "Signature Picks",
+      "description": "Top-rated attendee crowd-pleasers from shop bestseller lists.",
+      "wines": [
+        {
+          "id": "wine-bristol-florel",
+          "name": "Florel Reserve Malbec 2025",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z39042101414.webp"
+        },
+        {
+          "id": "wine-bristol-wild-elevation",
+          "name": "Wild Elevation Malbec 2024",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41700101414.webp"
+        },
+        {
+          "id": "wine-bristol-perez-cruz",
+          "name": "Perez Cruz Winemaker's Selection 2024",
+          "region": "Chile",
+          "grapeVariety": "Cabernet Sauvignon Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z34931100826.webp"
+        },
+        {
+          "id": "wine-bristol-gaston-declos",
+          "name": "Champagne Gaston Declos Brut",
+          "region": "Champagne, France",
+          "grapeVariety": "Pinot Noir Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38950102166.webp"
+        }
+      ]
+    }
+  ]
+}

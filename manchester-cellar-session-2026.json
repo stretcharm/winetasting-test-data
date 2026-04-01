@@ -1,0 +1,121 @@
+{
+  "venue": {
+    "id": "venue-manchester-cellar-2026",
+    "name": "Virgin Wines Manchester Pop-Up",
+    "eventName": "Cellar Session: New Discoveries",
+    "description": "A relaxed attendee-focused event with three guided tables and mixed regional flights.",
+    "backgroundImageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=1600&q=80",
+    "eventDate": "2026-06-05",
+    "eventStartAt": "2026-06-05T17:30:00.000Z",
+    "eventEndAt": "2026-06-05T21:00:00.000Z",
+    "venueWebsiteUrl": "https://www.virginwines.co.uk/",
+    "eventWebsiteUrl": "https://www.virginwines.co.uk/browse"
+  },
+  "tables": [
+    {
+      "id": "table-manchester-light-bright",
+      "name": "Light & Bright",
+      "description": "Fresh whites and sparkling pours to open the room.",
+      "wines": [
+        {
+          "id": "wine-mcr-senti",
+          "name": "Senti Prosecco Extra Dry NV",
+          "region": "Veneto, Italy",
+          "grapeVariety": "Glera (Prosecco)",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37256102461.webp"
+        },
+        {
+          "id": "wine-mcr-brio",
+          "name": "Brio Pinot Grigio 2024",
+          "region": "Italy",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41948101414.webp"
+        },
+        {
+          "id": "wine-mcr-16-pigs",
+          "name": "16 Little Black Pigs Pinot Grigio 2025",
+          "region": "South Eastern Australia",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36657102291.webp"
+        },
+        {
+          "id": "wine-mcr-black-pig-sb",
+          "name": "The Black Pig Sauvignon Blanc 2025",
+          "region": "Australia",
+          "grapeVariety": "Sauvignon Blanc",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36689102291.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-manchester-structured-reds",
+      "name": "Structured Reds",
+      "description": "Wines with depth, spice, and longer finishes.",
+      "wines": [
+        {
+          "id": "wine-mcr-prize-shiraz",
+          "name": "The Black Pig The Prize Shiraz 2023",
+          "region": "McLaren Vale, Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36779102291.webp"
+        },
+        {
+          "id": "wine-mcr-ripper",
+          "name": "Ripper Shiraz 2025",
+          "region": "Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z40409101414.webp"
+        },
+        {
+          "id": "wine-mcr-depasso",
+          "name": "Depasso Nero d'Avola Leggermente Appassito 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38735101434.webp"
+        },
+        {
+          "id": "wine-mcr-eghemon",
+          "name": "Eghemon Passimiento 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37042101434.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-manchester-world-tour",
+      "name": "World Tour",
+      "description": "Shop-favourite bottles from Argentina, Chile, France, and beyond.",
+      "wines": [
+        {
+          "id": "wine-mcr-florel",
+          "name": "Florel Reserve Malbec 2025",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z39042101414.webp"
+        },
+        {
+          "id": "wine-mcr-wild-elevation",
+          "name": "Wild Elevation Malbec 2024",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41700101414.webp"
+        },
+        {
+          "id": "wine-mcr-perez-cruz",
+          "name": "Perez Cruz Winemaker's Selection 2024",
+          "region": "Chile",
+          "grapeVariety": "Cabernet Sauvignon Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z34931100826.webp"
+        },
+        {
+          "id": "wine-mcr-gaston-declos",
+          "name": "Champagne Gaston Declos Brut",
+          "region": "Champagne, France",
+          "grapeVariety": "Pinot Noir Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38950102166.webp"
+        }
+      ]
+    }
+  ]
+}

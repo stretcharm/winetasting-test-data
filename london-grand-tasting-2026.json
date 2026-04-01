@@ -1,0 +1,121 @@
+{
+  "venue": {
+    "id": "venue-london-grand-2026",
+    "name": "Majestic London Bridge",
+    "eventName": "Spring Grand Tasting 2026",
+    "description": "A city tasting with crisp whites, bold reds, and a sparkling finale across guided table stations.",
+    "backgroundImageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1600&q=80",
+    "eventDate": "2026-05-14",
+    "eventStartAt": "2026-05-14T18:00:00.000Z",
+    "eventEndAt": "2026-05-14T21:30:00.000Z",
+    "venueWebsiteUrl": "https://www.majestic.co.uk/stores",
+    "eventWebsiteUrl": "https://www.majestic.co.uk/wine"
+  },
+  "tables": [
+    {
+      "id": "table-london-sparkling",
+      "name": "Sparkling Welcome",
+      "description": "Start with bright bubbles and mineral-driven freshness.",
+      "wines": [
+        {
+          "id": "wine-london-senti-prosecco",
+          "name": "Senti Prosecco Extra Dry NV",
+          "region": "Veneto, Italy",
+          "grapeVariety": "Glera (Prosecco)",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37256102461.webp"
+        },
+        {
+          "id": "wine-london-gaston-declos",
+          "name": "Champagne Gaston Declos Brut",
+          "region": "Champagne, France",
+          "grapeVariety": "Pinot Noir Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38950102166.webp"
+        },
+        {
+          "id": "wine-london-brio-pinot-grigio",
+          "name": "Brio Pinot Grigio 2024",
+          "region": "Italy",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41948101414.webp"
+        },
+        {
+          "id": "wine-london-16-pigs-pg",
+          "name": "16 Little Black Pigs Pinot Grigio 2025",
+          "region": "South Eastern Australia",
+          "grapeVariety": "Pinot Grigio",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36657102291.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-london-aromatic-whites",
+      "name": "Aromatic Whites",
+      "description": "Zesty and citrus-led whites from popular shop picks.",
+      "wines": [
+        {
+          "id": "wine-london-black-pig-sb",
+          "name": "The Black Pig Sauvignon Blanc 2025",
+          "region": "Australia",
+          "grapeVariety": "Sauvignon Blanc",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36689102291.webp"
+        },
+        {
+          "id": "wine-london-perez-cruz",
+          "name": "Perez Cruz Winemaker's Selection 2024",
+          "region": "Chile",
+          "grapeVariety": "Cabernet Sauvignon Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z34931100826.webp"
+        },
+        {
+          "id": "wine-london-florel-malbec",
+          "name": "Florel Reserve Malbec 2025",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z39042101414.webp"
+        },
+        {
+          "id": "wine-london-wild-elevation",
+          "name": "Wild Elevation Malbec 2024",
+          "region": "Mendoza, Argentina",
+          "grapeVariety": "Malbec",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z41700101414.webp"
+        }
+      ]
+    },
+    {
+      "id": "table-london-bold-reds",
+      "name": "Bold Reds",
+      "description": "Richer reds with spice, oak, and ripe fruit profiles.",
+      "wines": [
+        {
+          "id": "wine-london-prize-shiraz",
+          "name": "The Black Pig The Prize Shiraz 2023",
+          "region": "McLaren Vale, Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z36779102291.webp"
+        },
+        {
+          "id": "wine-london-ripper-shiraz",
+          "name": "Ripper Shiraz 2025",
+          "region": "Australia",
+          "grapeVariety": "Shiraz / Syrah",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z40409101414.webp"
+        },
+        {
+          "id": "wine-london-depasso",
+          "name": "Depasso Nero d'Avola Leggermente Appassito 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z38735101434.webp"
+        },
+        {
+          "id": "wine-london-eghemon",
+          "name": "Eghemon Passimiento 2024",
+          "region": "Italy",
+          "grapeVariety": "Nero d'Avola Blend",
+          "imageUrl": "https://d3f6h8s0w402y5.cloudfront.net/shared/product/400/Z37042101434.webp"
+        }
+      ]
+    }
+  ]
+}
